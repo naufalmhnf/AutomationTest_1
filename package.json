@@ -1,0 +1,22 @@
+{
+  "name": "blibli-cypress-qa",
+  "version": "1.0.0",
+  "description": "UI Automation Testing for Blibli.com using Cypress.",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "qa",
+    "blibli"
+  ],
+  "author": "Nama Anda",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^12.17.4"
+  }
+}
